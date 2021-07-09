@@ -1,0 +1,1 @@
+Das mehrfache Einlesen einer Datei von Trainingsdaten führt zu einer Diskrepanz im Zwischenspeicher. In diesem Fall ist der Zwischenspeicher zu leeren. 
