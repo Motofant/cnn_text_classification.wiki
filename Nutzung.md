@@ -1,5 +1,4 @@
-# Nutzung
-## Vorbereitung für Textverarbeitung
+# Vorbereitung für Textverarbeitung
 Um die Anwendung korrekt nutzen zu können müssen zunächst sämtliche genutzte Ordner erstellt werden. Die benötigten Ordner sind in test.ini in der entsprechenden Konfiguration einzusehen. Das gleiche gilt für die genutzten Wörterbuchdateien. Da diese an Stelle 0 und 1 zwei festgelegte Begriffe stehen wird empfohlen, das Beispielwörterbuch zu kopieren oder die Funktion -dict nutzen. 
 Zudem muss Datei für die Speicherung der Kategorien angelegt werden.
 
@@ -7,14 +6,14 @@ Die Anwendung liest einen Ordner als Eingabe ein. Aus diesem Grund sollten sich 
 
 Dabei werden die Dateien ordinal codiert zwischengespeichert und, nachdem sämtliche Ordner eingelesen wurden dem finalen Encoding unterzogen. Auf diese Weise kann die TF-IDF berechnet und sowie das W2V-Encoding generiert werden. 
 
-## Eingabedaten
+# Eingabedaten
 Die Eingabedaten müssen das CSV-Format besitzen. Trainingsdaten folgen dem Aufbau „Text Kategorie“. Diese Aneinanderreihung von Informationen wird durch tabspaces separiert.
 
-## Durchführung der Textverarbeitung
+# Durchführung der Textverarbeitung
 Die Textverarbeitung wird durch die Kommandozeile verwendet. Der Aufruf umfasst pipeline.py, sowie den Eingabeordner. Zusätzlich können optionale Parameter, wie in der README beschrieben, angegeben werden. 
 
-## Durchführung der Kategorisierung
+# Durchführung der Kategorisierung
 Die Kategorisierung wird durch die zweite Konfiguration gesteuert. Durch das Anpassen der Parameter können die genutzte Konfiguration die Eingabedatei, Speicherort der Gewichte und der Fakt, ob es sich um Trainingsdaten handelt, geändert werden. 
 
-## Abschluss
+# Abschluss
 Ist die Kategorisierung abgeschlossen und soll keine weitere Datei codiert oder dem Netzwerk vorgegeben werden sind sowohl „text_count“ als auch „word_max“ auf 0 zurückzusetzen. 
