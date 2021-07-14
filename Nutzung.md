@@ -13,7 +13,7 @@ Die Eingabedaten müssen das CSV-Format besitzen. Trainingsdaten folgen dem Aufb
 Die Textverarbeitung wird durch die Kommandozeile verwendet. Der Aufruf umfasst pipeline.py, sowie den Eingabeordner. Zusätzlich können optionale Parameter, wie in der README beschrieben, angegeben werden. 
 
 # Durchführung der Kategorisierung
-Die Kategorisierung wird durch die zweite Konfiguration gesteuert. Durch das Anpassen der Parameter können die genutzte Konfiguration die Eingabedatei, Speicherort der Gewichte und der Fakt, ob es sich um Trainingsdaten handelt, geändert werden. 
+Die Kategorisierung wird durch die zweite Konfiguration in cnn.ini gesteuert. Durch das Anpassen der Parameter können die genutzte Konfiguration die Eingabedatei, Speicherort der Gewichte und der Fakt, ob es sich um Trainingsdaten handelt, geändert werden. 
 
 # Abschluss
 Ist die Kategorisierung abgeschlossen und soll keine weitere Datei codiert oder dem Netzwerk vorgegeben werden sind sowohl „text_count“ als auch „word_max“ auf 0 zurückzusetzen. 
